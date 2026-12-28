@@ -1,52 +1,65 @@
 
 # Spring Boot Fundamentals
 
-A collection of Spring Boot applications and implementations
-developed during my PPA training and programming practice.
+A collection of Java-based Spring Boot applications developed
+during my PPA training and programming practice.
 
-This repository explores Java-based backend development,
-RESTful web services, dependency injection, layered
-application architecture, and database integration.
+This repository demonstrates progressive learning in backend
+development, from fundamental Spring Boot concepts to RESTful
+APIs, dependency injection, layered architecture, and MongoDB
+integration.
+
+## Repository Structure
+
+| Application | Concepts Demonstrated |
+| --- | --- |
+| 01-Spring-Boot-Basics | Application initialization and REST endpoints |
+| 02-Dependency-Injection | Inversion of Control, components and dependency injection |
+| 03-REST-API-CRUD | CRUD operations, search and filtering |
+| 04-MongoDB-Integration | Layered architecture and database persistence |
+| 05-ResponseEntity-and-Lombok | HTTP response handling, status codes and Lombok |
+
+Each application maintains its own source code, Maven
+configuration, and project dependencies.
 
 ## Concepts Covered
 
-| Topic | Concepts |
-| --- | --- |
-| Spring Boot Fundamentals | Application setup and configuration |
-| Dependency Injection | Spring IoC and component management |
-| RESTful APIs | GET, POST, PUT and DELETE operations |
-| Controller Layer | HTTP request handling and routing |
-| Service Layer | Business logic implementation |
-| Repository Layer | Database access and persistence |
-| Database Integration | MongoDB and Spring Data MongoDB |
-| Response Handling | ResponseEntity and HTTP status codes |
-| Lombok | Reducing repetitive Java boilerplate code |
-| Dependency Management | Maven and project dependencies |
-| CRUD Operations | Creating, reading, updating and deleting records |
-| Layered Architecture | Separation of application responsibilities |
-
-## Technologies Used
-
-- Java
-- Spring Boot
-- Spring Framework
+- Spring Boot application configuration
+- Inversion of Control (IoC)
+- Dependency Injection
+- RESTful API development
+- HTTP methods and status codes
+- CRUD operations
+- Controller, Service and Repository layers
 - Spring Data MongoDB
-- MongoDB
-- Maven
-- Lombok
-- REST APIs
+- Database integration and persistence
+- ResponseEntity and response handling
+- Lombok annotations
+- Maven dependency management
+
+## Technology Stack
+
+| Technology | Purpose |
+| --- | --- |
+| Java | Core programming language |
+| Spring Boot | Backend application development |
+| Spring Framework | Dependency injection and component management |
+| Spring Data MongoDB | Database access and persistence |
+| MongoDB | NoSQL database |
+| Maven | Build and dependency management |
+| Lombok | Reduction of boilerplate code |
 
 ## Application Architecture
 
 The database-driven applications demonstrate a layered
-architecture that separates request handling, business
-logic, and database operations.
+architecture that separates request handling, application
+logic, and data persistence.
 
 ```text
 HTTP Client
      |
      v
-Controller Layer
+REST Controller
      |
      v
 Service Layer
@@ -58,17 +71,8 @@ Repository Layer
 MongoDB Database
 ```
 
-This architecture provides a foundation for maintainable
-and modular backend application development.
-
-## Repository Structure
-
-The repository contains Spring Boot coursework applications
-exploring individual framework concepts and database-driven
-backend development.
-
-Each application maintains its own source code, Maven
-configuration, and required project dependencies.
+This separation of responsibilities provides a foundation
+for modular and maintainable backend applications.
 
 ## Getting Started
 
@@ -77,10 +81,10 @@ configuration, and required project dependencies.
 - Java Development Kit (JDK)
 - Apache Maven or Maven Wrapper
 - MongoDB for database-driven applications
-- IDE such as IntelliJ IDEA or Visual Studio Code
+- IntelliJ IDEA or another Java-compatible IDE
 
-Check the Java version specified in each application's
-`pom.xml` before execution.
+Refer to each application's `pom.xml` for its specific
+Java version and dependency requirements.
 
 ### Clone the Repository
 
@@ -91,9 +95,10 @@ cd Spring-Boot-Fundamentals
 
 ### Run an Application
 
-Navigate to the required application directory and execute:
+Navigate to the desired application directory.
 
 ```bash
+cd 01-Spring-Boot-Basics
 mvn spring-boot:run
 ```
 
@@ -103,26 +108,26 @@ Alternatively, use the Maven Wrapper:
 ./mvnw spring-boot:run
 ```
 
-Configure the database connection where required before
-starting the application.
+For database-driven applications, ensure MongoDB is running
+and configure the database connection in the corresponding
+`application.properties` file before execution.
 
-## Learning Objectives
+## Learning Outcomes
 
-- Understand the Spring Boot application lifecycle.
-- Develop RESTful web services using Java.
-- Understand dependency injection and inversion of control.
-- Implement layered backend application architecture.
-- Perform database operations using Spring Data MongoDB.
-- Understand HTTP methods and response handling.
-- Manage project dependencies using Maven.
-- Establish a foundation for enterprise Java development.
+- Understanding Spring Boot application development.
+- Implementing RESTful web services using Java.
+- Applying dependency injection and inversion of control.
+- Understanding layered backend architecture.
+- Integrating applications with MongoDB.
+- Handling HTTP requests, responses, and status codes.
+- Managing project dependencies using Maven.
+- Establishing a foundation for enterprise Java development.
 
-## Academic and Technical Relevance
+## Project Scope
 
-The concepts explored in this repository provide a
-foundation for backend software engineering, enterprise
-application development, distributed systems, and
-database-driven applications.
+These applications are educational implementations intended
+to demonstrate Spring Boot concepts and backend development
+fundamentals rather than production-ready software.
 
 ## Acknowledgements
 
